@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Buscador Jurisprudência TCE-GO</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <h1>🔎 Buscador Jurisprudência TCE-GO</h1>
+    <p class="subtitle">Acervo local com ementas e redirecionamento ao portal oficial</p>
+  </header>
+
+  <main>
+    <form id="search-form" class="search-form">
+      <div class="row">
+        <input type="text" id="search-input" placeholder="Digite palavras-chave, ex: Goinfra contrato">
+        <button type="submit">Buscar</button>
+      </div>
+
+      <div class="filters">
+        <label class="field">
+          <span>Ano</span>
+          <input type="number" id="filter-year" min="2000" max="2099" placeholder="ex: 2023">
+        </label>
+
+        <label class="field" style="position:relative;">
+          <span>Relator</span>
+          <input type="text" id="filter-rapporteur" placeholder="Nome do relator" autocomplete="off">
+          <ul id="rapporteur-list" class="autocomplete-list"></ul>
+        </label>
+
+        <label class="field">
+          <span>Tipo</span>
+          <select id="filter-type">
+            <option value="">Qualquer</option>
+            <option value="Acórdão">Acórdão</option>
+            <option value="Decisão">Decisão</option>
+            <option value="Resolução">Resolução</option>
+          </select>
+        </label>
+
+        <label class="field">
+          <span>Tema</span>
+          <select id="filter-theme">
+            <option value="">Tema (qualquer)</option>
+          </select>
+        </label>
+      </div>
+    </form>
+
+    <div id="results" class="results"></div>
+  </main>
+
+  <footer>
+    <small>Protótipo local · Abrir original no portal oficial do TCE-GO</small>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

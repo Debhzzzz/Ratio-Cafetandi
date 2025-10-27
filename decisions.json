@@ -1,0 +1,35 @@
+[
+  {
+    "id": "2023001",
+    "title": "Acórdão 001/2023 - Contrato de Pavimentação - Goinfra",
+    "date": "2023-02-15",
+    "rapporteur": "Relator Fulano de Tal",
+    "decision_type": "Acórdão",
+    "summary": "Análise de legalidade de contrato de pavimentação envolvendo a Goinfra; irregularidades em cláusulas contratuais.",
+    "url": "https://decisoes.tce.go.gov.br/acordao/2023001",
+    "pdf_url": "https://decisoes.tce.go.gov.br/documents/2023001.pdf",
+    "themes": ["Contratos", "Obras Públicas", "Goinfra"]
+  },
+  {
+    "id": "2022045",
+    "title": "Decisão 045/2022 - Licitação Suspensa - Goinfra",
+    "date": "2022-11-03",
+    "rapporteur": "Relator Beltrano",
+    "decision_type": "Decisão",
+    "summary": "Suspensão de procedimento licitatório por inconsistências no edital relacionadas a critérios técnicos.",
+    "url": "https://decisoes.tce.go.gov.br/decisao/2022045",
+    "pdf_url": null,
+    "themes": ["Licitações", "Goinfra"]
+  },
+  {
+    "id": "2021060",
+    "title": "Resolução 060/2021 - Orientação sobre prestação de contas",
+    "date": "2021-06-20",
+    "rapporteur": "Relator Cicrano",
+    "decision_type": "Resolução",
+    "summary": "Normas e orientações sobre procedimentos de prestação de contas para entidades vinculadas ao estado.",
+    "url": "https://decisoes.tce.go.gov.br/resolucao/2021060",
+    "pdf_url": "https://decisoes.tce.go.gov.br/documents/2021060.pdf",
+    "themes": ["Prestação de Contas", "Normas"]
+  }
+]
